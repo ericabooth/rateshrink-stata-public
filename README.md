@@ -1,7 +1,7 @@
 # rateshrink
 
 Empirical-Bayes shrinkage for noisy small-denominator rates in Stata.
-Current version: 0.1.4.
+Current version: 0.2.0.
 
 Rates computed on tiny denominators are wild by construction. A single
 failure at a five-person clinic can drop it to the bottom of a ranking that
@@ -123,7 +123,8 @@ tripcheck code using rateshrink.ado, tests(test_rateshrink.do) faults(rateshrink
 
 ## Changelog
 
-- 0.1.4 (2026-12-11): three options from the published methods paper.
+- 0.2.0 (2026-12-11): three new options from the published methods paper,
+  so the middle digit of the version moves.
   `adams(newvar)` writes the Adams (2009) signal-to-noise reliability, so
   you can see where it departs from `rel()` (small units, and rates near 0
   or 1). `threshold(#)` with `pbelow(newvar)` writes each unit's posterior

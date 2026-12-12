@@ -477,7 +477,7 @@ rateshrink, success(y) denominator(expos) generate(w12) ci(95) rel(r12)
 confirm variable w12 w12_lb w12_ub r12, exact
 
 * --------------------------------------------------------------------------
-* Test 13 (0.1.4): options from the published paper: adams(), threshold()
+* Test 13 (0.2.0): options from the published paper: adams(), threshold()
 * with pbelow(), minrel()
 * --------------------------------------------------------------------------
 display as text "Test 13: adams(), threshold() with pbelow(), minrel()"

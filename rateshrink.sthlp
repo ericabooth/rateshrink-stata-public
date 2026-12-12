@@ -1,5 +1,5 @@
 {smcl}
-{* *! version 0.1.4  2026-12-11}{...}
+{* *! version 0.2.0  2026-12-11}{...}
 {viewerjumpto "Syntax" "rateshrink##syntax"}{...}
 {viewerjumpto "Description" "rateshrink##description"}{...}
 {viewerjumpto "Options" "rateshrink##options"}{...}

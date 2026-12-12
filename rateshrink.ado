@@ -1,4 +1,4 @@
-*! version 0.1.4  11dec2026  Eric A. Booth, Sr Researcher, Texas 2036
+*! version 0.2.0  11dec2026  Eric A. Booth, Sr Researcher, Texas 2036
 *! rateshrink: empirical-Bayes shrinkage for noisy small-denominator rates
 *! Methods paper: Field, Malone, Dong, Booth, and Hastings (2026),
 *!   "Rethinking 'signal-to-noise': a coherent beta-binomial reliability
@@ -12,7 +12,8 @@
 *                   names (it used to leave generate() behind on error);
 *                   the test battery checks reference values computed
 *                   outside Stata and tests each input check on its own
-* 0.1.4  11dec2026  options from the published paper (Field et al. 2026):
+* 0.2.0  11dec2026  new options (a minor release under semantic versioning),
+*                   from the published paper (Field et al. 2026):
 *                   adams() writes the Adams (2009) signal-to-noise
 *                   reliability for comparison; threshold() with pbelow()
 *                   writes each unit's posterior probability of a true rate
