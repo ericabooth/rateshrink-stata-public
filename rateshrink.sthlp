@@ -59,7 +59,7 @@ for dashboards, rankings, and benchmarking.
 {pstd}
 The reliability options ({cmd:rel()}, {cmd:adams()}, {cmd:threshold()} with
 {cmd:pbelow()}, and {cmd:minrel()}) implement the methods in Field, Malone,
-Dong, Booth, and Hastings (2026), {it:Health Services and Outcomes Research}
+Dong, {bf:Booth}, and Hastings (2026), {it:Health Services and Outcomes Research}
 {it:Methodology}; see {help rateshrink##methods:Methods} and
 {help rateshrink##citation:Citation}.
 
@@ -127,7 +127,7 @@ reliability is stored in {cmd:r(meanrel)}.{p_end}
 var(p)/(var(p) + p-hat(1 − p-hat)/n), where var(p) =
 alpha·beta/((alpha + beta)^2(alpha + beta + 1)) is the variance of the
 fitted prior and p-hat is the unit's own raw rate.  It is provided so you
-can compare the two statistics on your data, as Field et al. (2026) do.
+can compare the two statistics on your data, as Field, Malone, Dong, {bf:Booth}, and Hastings (2026) do.
 Because its error term uses the unit's own rate, a unit with a raw rate of
 0 or 1 gets an Adams reliability of 1 at any caseload, and units with rates
 far from the middle get higher values than their caseload supports.  The
@@ -189,7 +189,7 @@ CTT-coherent reliability statistic for that unit, so the shrinkage factor
 {cmd:rateshrink} applies and the reliability {cmd:rel()} reports are one
 and the same quantity.  This identity, and the case for it as a more stable
 alternative to the Adams (2009) signal-to-noise approach used in provider
-profiling, is developed in Field, S., Malone, P., Dong, F., Booth, E., and
+profiling, is developed in Field, S., Malone, P., Dong, F., {bf:Booth, E.}, and
 Hastings, P. (2026), "Rethinking 'signal-to-noise': a coherent
 beta-binomial reliability formulation for assessing quality measures,"
 {it:Health Services and Outcomes Research Methodology},
@@ -294,14 +294,14 @@ supported in this version.
 If you use {cmd:rateshrink}, please cite the methods paper and the package:{p_end}
 
 {phang}
-Field, S., P. Malone, F. Dong, E. Booth, and P. Hastings. 2026.
+Field, S., P. Malone, F. Dong, {bf:E. Booth}, and P. Hastings. 2026.
 Rethinking "signal-to-noise": a coherent beta-binomial reliability
 formulation for assessing quality measures.
 {it:Health Services and Outcomes Research Methodology}.
 {browse "https://doi.org/10.1007/s10742-026-00403-x"}.{p_end}
 
 {phang}
-Booth, E. A. 2026. rateshrink: Stata module for empirical-Bayes shrinkage of
+{bf:Booth, E. A.} 2026. rateshrink: Stata module for empirical-Bayes shrinkage of
 noisy small-denominator rates. Version 0.2.0.
 {browse "https://github.com/ericabooth/rateshrink-stata-public"}.{p_end}
 

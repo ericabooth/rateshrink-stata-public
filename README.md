@@ -23,14 +23,14 @@ and `ci(#)` adds equal-tailed posterior interval variables. With
 `type(ebbeta)`, `rel(newvar)` also generates each unit's Beta-binomial
 reliability, n/(n + alpha + beta), which is the weight the posterior mean
 places on the unit's own data. Three more `type(ebbeta)` options follow
-the published methods paper (Field et al. 2026, below): `adams(newvar)`
+the published methods paper (Field, Malone, Dong, **Booth**, and Hastings 2026, below): `adams(newvar)`
 writes the Adams (2009) signal-to-noise reliability for comparison,
 `threshold(#)` with `pbelow(newvar)` writes each unit's posterior
 probability that its true rate is below a benchmark, and `minrel(#)`
 reports the caseload a unit needs to reach a target reliability.
 
 These reliability options are the Stata implementation of our paper:
-Field, Malone, Dong, Booth, and Hastings (2026), "Rethinking
+Field, Malone, Dong, **Booth**, and Hastings (2026), "Rethinking
 'signal-to-noise': a coherent beta-binomial reliability formulation for
 assessing quality measures," *Health Services and Outcomes Research
 Methodology*, <https://doi.org/10.1007/s10742-026-00403-x>. The paper's R
@@ -164,17 +164,17 @@ tripcheck code using rateshrink.ado, tests(test_rateshrink.do) faults(rateshrink
 
 If you use `rateshrink`, please cite the methods paper and the package:
 
-- Field, S., Malone, P., Dong, F., Booth, E., and Hastings, P. (2026).
+- Field, S., Malone, P., Dong, F., **Booth, E.**, and Hastings, P. (2026).
   "Rethinking 'signal-to-noise': a coherent beta-binomial reliability
   formulation for assessing quality measures." *Health Services and
   Outcomes Research Methodology*. <https://doi.org/10.1007/s10742-026-00403-x>
-- Booth, E. A. (2026). *rateshrink: Stata module for empirical-Bayes
+- **Booth, E. A.** (2026). *rateshrink: Stata module for empirical-Bayes
   shrinkage of noisy small-denominator rates*, version 0.2.0.
   <https://github.com/ericabooth/rateshrink-stata-public>
 
 ## References
 
-Field, S., Malone, P., Dong, F., Booth, E., and Hastings, P. (2026).
+Field, S., Malone, P., Dong, F., **Booth, E.**, and Hastings, P. (2026).
 "Rethinking 'signal-to-noise': a coherent beta-binomial reliability
 formulation for assessing quality measures." *Health Services and Outcomes
 Research Methodology*. <https://doi.org/10.1007/s10742-026-00403-x>.
