@@ -27,7 +27,16 @@ the published methods paper (Field et al. 2026, below): `adams(newvar)`
 writes the Adams (2009) signal-to-noise reliability for comparison,
 `threshold(#)` with `pbelow(newvar)` writes each unit's posterior
 probability that its true rate is below a benchmark, and `minrel(#)`
-reports the caseload a unit needs to reach a target reliability. After running, the command prints the estimated
+reports the caseload a unit needs to reach a target reliability.
+
+These reliability options are the Stata implementation of our paper:
+Field, Malone, Dong, Booth, and Hastings (2026), "Rethinking
+'signal-to-noise': a coherent beta-binomial reliability formulation for
+assessing quality measures," *Health Services and Outcomes Research
+Methodology*, <https://doi.org/10.1007/s10742-026-00403-x>. The paper's R
+code and replication materials are in
+[BetaBinomialPaperMaterials](https://github.com/ericabooth/BetaBinomialPaperMaterials).
+See [How to cite](#how-to-cite). After running, the command prints the estimated
 prior and a one-line summary of the largest move and which unit moved
 most.
 
@@ -150,6 +159,18 @@ tripcheck code using rateshrink.ado, tests(test_rateshrink.do) faults(rateshrink
   plot example now runs on the proportions data it needs, and the test
   battery finds the package folder itself.
 - 0.1.1 (2026-07-06): first public release.
+
+## How to cite
+
+If you use `rateshrink`, please cite the methods paper and the package:
+
+- Field, S., Malone, P., Dong, F., Booth, E., and Hastings, P. (2026).
+  "Rethinking 'signal-to-noise': a coherent beta-binomial reliability
+  formulation for assessing quality measures." *Health Services and
+  Outcomes Research Methodology*. <https://doi.org/10.1007/s10742-026-00403-x>
+- Booth, E. A. (2026). *rateshrink: Stata module for empirical-Bayes
+  shrinkage of noisy small-denominator rates*, version 0.2.0.
+  <https://github.com/ericabooth/rateshrink-stata-public>
 
 ## References
 

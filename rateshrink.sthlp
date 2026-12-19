@@ -7,6 +7,7 @@
 {viewerjumpto "Stored results" "rateshrink##results"}{...}
 {viewerjumpto "Examples" "rateshrink##examples"}{...}
 {viewerjumpto "Remarks" "rateshrink##remarks"}{...}
+{viewerjumpto "Citation" "rateshrink##citation"}{...}
 
 {title:Title}
 
@@ -54,6 +55,13 @@ unit's raw rate toward the overall mean in proportion to how little data
 supports it, so a unit with 5 cases is nudged hard toward the average while
 a unit with 500 barely moves.  The result is a set of rates stable enough
 for dashboards, rankings, and benchmarking.
+
+{pstd}
+The reliability options ({cmd:rel()}, {cmd:adams()}, {cmd:threshold()} with
+{cmd:pbelow()}, and {cmd:minrel()}) implement the methods in Field, Malone,
+Dong, Booth, and Hastings (2026), {it:Health Services and Outcomes Research}
+{it:Methodology}; see {help rateshrink##methods:Methods} and
+{help rateshrink##citation:Citation}.
 
 {pstd}
 Two models are available.  {cmd:type(ebbeta)} (the default) is Beta-binomial
@@ -277,6 +285,25 @@ with {cmd:if} on each group, or a full multilevel model
 The prior is estimated from the same data being shrunk, so with very few
 units (under about 10) the prior itself is noisy.  Weights are not
 supported in this version.
+
+
+{marker citation}{...}
+{title:Citation}
+
+{pstd}
+If you use {cmd:rateshrink}, please cite the methods paper and the package:{p_end}
+
+{phang}
+Field, S., P. Malone, F. Dong, E. Booth, and P. Hastings. 2026.
+Rethinking "signal-to-noise": a coherent beta-binomial reliability
+formulation for assessing quality measures.
+{it:Health Services and Outcomes Research Methodology}.
+{browse "https://doi.org/10.1007/s10742-026-00403-x"}.{p_end}
+
+{phang}
+Booth, E. A. 2026. rateshrink: Stata module for empirical-Bayes shrinkage of
+noisy small-denominator rates. Version 0.2.0.
+{browse "https://github.com/ericabooth/rateshrink-stata-public"}.{p_end}
 
 
 {title:Author}
