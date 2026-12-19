@@ -1,5 +1,5 @@
 {smcl}
-{* *! version 0.2.0  2026-12-11}{...}
+{* *! version 0.2.0  2026-12-19}{...}
 {viewerjumpto "Syntax" "rateshrink##syntax"}{...}
 {viewerjumpto "Description" "rateshrink##description"}{...}
 {viewerjumpto "Options" "rateshrink##options"}{...}
@@ -69,8 +69,8 @@ mean.
 {pstd}
 After running, {cmd:rateshrink} prints the estimated prior and a one-line
 summary of the largest move (max |raw − shrunken|) and which unit moved
-most.  Large moves always belong to small denominators; that is the method
-working as intended.
+most.  Large moves tend to belong to small denominators; that is the method
+working as intended.  A mid-size unit with an extreme rate can also move far.
 
 
 {marker options}{...}
@@ -108,7 +108,7 @@ number.{p_end}
 {phang}{opth rel(newvar)} generates each unit's Beta-binomial reliability,
 {it:n}/({it:n} + alpha + beta), using the estimated prior.  It equals the
 weight the posterior mean places on the unit's own data, so it lies in
-(0, 1] and rises with the denominator.  Available only with
+(0, 1) and rises with the denominator.  Available only with
 {cmd:type(ebbeta)}; with {cmd:type(ebgamma)}, {cmd:rel()} exits with
 error 198 because this reliability statistic is defined under the
 Beta-binomial model.  The name must differ from {cmd:generate()} and,

@@ -1,5 +1,5 @@
 * ==========================================================================
-* test_rateshrink.do: test battery for rateshrink v0.1.3
+* test_rateshrink.do: test battery for rateshrink v0.2.0
 * Run from any scratch directory:  stata-mp -b do test_rateshrink.do "<package folder>"
 * All paths are set in globals below; nothing else is hard-coded.
 * ==========================================================================
