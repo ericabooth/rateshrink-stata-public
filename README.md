@@ -298,6 +298,14 @@ Adams (2009) signal-to-noise approach used in provider profiling
 
 MIT. See [LICENSE](LICENSE). Copyright (c) 2026 Eric A. Booth.
 
+## Companion book
+
+`rateshrink` is used in Chapters 7 and 15 of:
+
+Booth, E. A., and E. Teas. January 2027. *Applied Program Evaluation Using Stata:
+A Practical Workflow from Data to Deliverables*. Austin, TX: Applied Evidence Press.
+<https://ericabooth.github.io/applied-evaluation-stata/>
+
 ## Authors
 
 Eric A. Booth, Sr Researcher, Texas 2036 (eric.a.booth@gmail.com).
