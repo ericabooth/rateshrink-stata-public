@@ -212,60 +212,27 @@ and fail counts at the end.
 
 ## Changelog
 
-- 0.3.0 (2026-12-19): new options, so the middle digit of the version
-  moves. `method(ml)` fits the prior by maximum likelihood, of the
+- 0.3.0 (2026-12-19): `method(ml)` fits the prior by maximum likelihood, of the
   beta-binomial under `type(ebbeta)` and of the negative binomial under
-  `type(ebgamma)`; on the paper's data it reproduces the paper's prior.
-  `method(mm)`, the method of moments, stays the default, and its results
-  are unchanged. `prior(# #)` supplies alpha and beta and skips estimation.
-  New stored results: `r(M)`, `r(sd)`, `r(method)`, `r(floor)`,
-  `r(fallback)`, and with `method(ml)` `r(ll)` and `r(converged)`. The
-  command prints a note when fewer than 20 units enter the estimate. Test 15
-  covers the new options, `rateshrink_faults.txt` gains faults 13 to 20, and
-  `verify_rateshrink.do` checks `method(ml)` and `prior()` against R on the
-  paper's data.
-- 0.2.1 (2026-12-19): fixes. With `type(ebbeta)`, data in which every count
-  is zero, or every count equals its denominator, now exit with error 459;
-  before, the command fell back to a Beta(1, 1) prior with mean 0.5 and
-  pulled the rates toward 0.5. The floor on the between-unit variance is now
-  relative to the scale of the rate (1e-6 times p-bar(1 - p-bar) for
-  `ebbeta`, 1e-6 times r-bar squared for `ebgamma`). Before, a fixed floor of
-  1e-6 raised a small but real variance of a rare-event rate (a rate near
-  0.001 with prior size near 3,000 came out with M near 1,000), and under
-  `ebgamma` it made the results depend on the units of the exposure.
-  `ebbeta` now prints a note when the floor applies, as `ebgamma` did.
-  Whole-number `id()` values print in full (a 10-digit provider number
-  printed as 1.23e+09), and an `id()` value that contains a double quote no
-  longer breaks the summary line. On data where neither the old floor nor
-  the new one applies, results are unchanged.
-  Test 14 covers the fixes, `rateshrink_faults.txt` gains faults 9 to 12,
-  and `verify_rateshrink.do` is new.
-- 0.2.0 (2026-12-11): three new options from the published methods paper,
-  so the middle digit of the version moves.
-  `adams(newvar)` writes the Adams (2009) signal-to-noise reliability, so
-  you can see where it departs from `rel()` (small units, and rates near 0
-  or 1). `threshold(#)` with `pbelow(newvar)` writes each unit's posterior
-  probability that its true rate is below `#`. `minrel(#)` reports the
-  caseload at which reliability reaches `#`, in `r(minn)`. Results of
-  earlier options are unchanged. Test 13 checks the three options against
-  their formulas and tests each new input check.
-- 0.1.3 (2026-12-09): `rel()` may not reuse the `generate()` name or its
-  `_lb` and `_ub` names; before, the command stopped partway and left the
-  `generate()` variable behind. Results are unchanged. The test battery
-  gained Tests 8 to 12 after a `tripcheck` run showed faults that the tests
-  missed:
-  - Test 8 compares both models with reference values computed in Python.
-  - Test 9 checks the interval bounds as posterior percentiles.
-  - Test 10 tests each input check on data with only one bad value. Two of
-    the old error tests could not fail: with their own check broken, a
-    different check stopped the command with the same error.
-  - Test 11 checks missing values with no `if` or `in`, and `r(maxunit)`
-    and `r(generate)`.
-  - Test 12 checks both fallback priors and the new `rel()` name check.
-- 0.1.2 (2026-11-09): `ci(0)` is now an error, like `ci(100)`; before,
-  it silently meant "no interval". Omit `ci()` for no interval. The help
-  plot example now runs on the proportions data it needs, and the test
-  battery finds the package folder itself.
+  `type(ebgamma)`. `method(mm)`, the method of moments, stays the default.
+  `prior(# #)` supplies alpha and beta. New stored results: `r(M)`, `r(sd)`,
+  `r(method)`, `r(floor)`, `r(fallback)`, and with `method(ml)` `r(ll)` and
+  `r(converged)`. The command prints a note when fewer than 20 units enter the
+  estimate.
+- 0.2.1 (2026-12-19): the floor on the between-unit variance is relative to the
+  scale of the rate, so results for rare events, and `ebgamma` results that use
+  the floor, can differ from 0.2.0. Data in which every count is zero, or every
+  count equals its denominator, exit with error 459. `ebbeta` prints a note when
+  the floor applies. Whole-number `id()` values print in full.
+- 0.2.0 (2026-12-11): three options from the published methods paper.
+  `adams(newvar)` writes the Adams (2009) signal-to-noise reliability.
+  `threshold(#)` with `pbelow(newvar)` writes each unit's posterior probability
+  that its true rate is below `#`. `minrel(#)` reports the caseload at which
+  reliability reaches `#`, in `r(minn)`.
+- 0.1.3 (2026-12-09): `rel()` needs a name of its own, apart from the
+  `generate()` name and its `_lb` and `_ub` names.
+- 0.1.2 (2026-11-09): `ci()` takes values between 0 and 100. Omit it for no
+  interval.
 - 0.1.1 (2026-07-06): first public release.
 
 ## How to cite
