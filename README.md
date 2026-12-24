@@ -183,7 +183,8 @@ units toward the mean as well as noisy ones.
 ## Testing
 
 `test_rateshrink.do` checks the shrinkage geometry, the intervals, the
-reliability identity, every error code, and reference values for both
+reliability identity, the input checks (error codes 110, 198, 459, and 2001),
+and reference values for both
 models, computed in Python from the formulas in the help file. Run it in
 batch from any scratch directory and pass the package folder as the
 argument (`stata-mp -b do test_rateshrink.do "<package folder>"`). Stata
@@ -306,6 +307,6 @@ Booth, E. A., and E. Teas. January 2027. *Applied Program Evaluation Using Stata
 A Practical Workflow from Data to Deliverables*. Austin, TX: Applied Evidence Press.
 <https://ericabooth.github.io/applied-evaluation-stata/>
 
-## Authors
+## Author
 
 Eric A. Booth, Sr Researcher, Texas 2036 (eric.a.booth@gmail.com).
