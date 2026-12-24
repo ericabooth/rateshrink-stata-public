@@ -55,7 +55,7 @@ order does not depend mostly on chance variation in small caseloads.
 From GitHub:
 
 ```stata
-net install rateshrink, from("https://raw.githubusercontent.com/ericabooth/rateshrink-stata-public/main/") replace force
+net install rateshrink, from("https://raw.githubusercontent.com/ericabooth/rateshrink-stata-public/main/") replace
 help rateshrink
 ```
 
