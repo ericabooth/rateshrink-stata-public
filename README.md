@@ -81,7 +81,7 @@ The output reports the estimated Beta prior, then a summary line such as
 `largest move: site = 6, raw  0.0000 -> shrunken  0.1688`. The rates of
 units with small denominators and extreme raw rates move the most; the
 rates of large sites barely change. For event rates against exposure, use
-`type(ebgamma)`:
+`type(ebgamma)` with your own count and exposure variables:
 
 ```stata
 rateshrink, success(events) denominator(pyears) generate(rshrunk) type(ebgamma)
